@@ -2,13 +2,15 @@
 
 We try our best to make it as easy to setup as placing an advanced computer and using it. Sadly this isn't possible but it is still easy to set up
 
-### Requirements:
-* A Computronics Cassette Tape of a minimum of 16 minutes (Can be less but songs may be cut off and the shuffle function won't work fully)
-* A Computronics tape drive
-* An Advanced Computer from ComputerCraft
+### Mod requirement:
+- ComputerCraft
+- Computronics
 
-### Placing the items:
+### Hardware setup:
+- Connect the tape drive to a computer
+- Put a cassette inside (minimum of 16 minutes)
+- Place a speaker next to the tape drive (optional)
 
-* Place the tape drive next to the computer 
-* Put the cassette tape into the tape drive.
-* Install the program using the command explained in the readme
+### Software setup:
+- It is recommended to use MBS (Mildly Better Shell) to be able to scroll through the song list, just run mbs install
+- To install musicify, run:  `wget run https://raw.githubusercontent.com/RubenHetKonijn/musicify/main/install.lua`
