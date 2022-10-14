@@ -1,5 +1,3 @@
-### Frequently Asked Questions
-Find Frequendly Asked Questions here
+## How do I get more songs?
 
- **Q:** How do I add more songs?
- **A:** Make an Issue with the tag Song Request
+[Make an issue](https://github.com/knijn/musicify/issues/new/choose) and select the "Song Request" option.
